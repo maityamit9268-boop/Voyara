@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Search results</title>
+
+    <link rel="stylesheet" href="../CSS/main.css">
+    <link rel="stylesheet" href="../CSS/search.css">
+    <link rel="stylesheet" href="../CSS/Responsive/media-queries.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anek+Devanagari:wght@100..800&family=Cantora+One&family=Kaisei+Tokumin&family=Signika:wght@300..700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+    <nav class="navbar">
+
+        <div class="name">Voyara</div>
+
+        <style>
+            .name {
+                color: black;
+            }
+
+            .redirect {
+                background: rgba(126, 126, 126, 0.297);
+
+                backdrop-filter: blur(12px);
+                -webkit-backdrop-filter: blur(12px);
+
+                border: 1px solid rgba(255, 255, 255, 0.25);
+
+
+            }
+
+            .search-input {
+                background: rgba(255, 255, 255, 0.297);
+
+                backdrop-filter: blur(12px);
+                -webkit-backdrop-filter: blur(12px);
+
+                border: 1px solid rgba(165, 165, 165, 0.53);
+            }
+        </style>
+
+        <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-controls="site-nav" aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <div class="redirect" id="site-nav">
+            <a href="homepage.html" class="links">Home</a>
+            <a href="homepage.html#faq" class="links">FAQs</a>
+            <a href="#footer" class="links">Support</a>
+        </div>
+
+    </nav>
+
+    <div class="search">
+        <button class="back"><img src="../Assets/Icons/move-left (1).svg" alt=""></button>
+
+        <div class="search-box">
+
+          
+            <div class="search-input">
+  <img src="../Assets/Icons/map-pin.svg" alt="">
+                
+
+                <input type="text" placeholder="Search city or place..." id="dest-search">
+
+                <button class="clear-search"><img src="../Assets/Icons/circle-x.svg" alt=""></button>
+            </div>
+
+            <button class="search-btn"><img src="../Assets/Icons/search (2).svg" alt=""></button>
+
+            <div class="search-suggestions" hidden>
+                <h2 class="suggestion-heading"></h2>
+                <div class="suggestion-list"></div>
+
+                <template id="suggestions-template">
+                    <div class="destination-item">
+                        <img src="" alt="" class="destination-image">
+
+                        <div class="destination-info">
+                            <h3 class="destination-name"></h3>
+                            <p class="destination-location">
+                                <img class="destination-location-icon" src="../Assets/Icons/map-pin.svg" alt="">
+                                <span></span>
+                            </p>
+                        </div>
+
+                        <img class="destination-arrow" src="../Assets/Icons/move-up-right.svg" alt="">
+                    </div>
+                </template>
+
+                <p class="suggestion-no-results" hidden>No destinations found. Try another location.</p>
+            </div>
+        </div>
+
+    </div>
+
+    <section class="page-results" hidden>
+        <div class="heading">
+            <h2 class="showingResultsFor"></h2>
+        </div>
+
+        <div class="results-container">
+            <template id="results-template">
+                <div class="result-card">
+                    <img src="" alt="" class="result-image">
+                    <h3 class="result-name"></h3>
+                    <p class="result-para"></p>
+                </div>
+            </template>
+
+            <div class="page-no-results" hidden>
+                <h3>No destinations found</h3>
+                <p>Try searching for another location.</p>
+            </div>
+        </div>
+    </section>
+
+<div class="footer-overlay">
+
+    <footer class="footer" id="footer">
+
+        <div class="footer-name">Voyara</div>
+
+        <div class="footer-para">Create Memories.Have fun.Discover Places</div>
+
+        <hr class="underline">
+
+        <div class="tags">
+            <a href="homepage.html?dialog=explore#hero">explore</a>
+            <a href="homepage.html?dialog=about#about-popup">about</a>
+            <span>contact</span>
+        </div>
+
+        <hr class="underline">
+
+        <div class="footer-para">© 2026 Voyara. All rights reserved.</div>
+
+         <div class="help">
+            <h2>
+                Still need help?
+            </h2>
+            <p>contact us on - voyaraofficial@gmail.com</p>
+        </div>
+
+    </footer>
+</div>
+
+ <script> const name = document.querySelector(".name");
+        name.addEventListener("click", () => {
+            window.location.href = "homepage.html"
+        });
+
+    </script>
+
+    <script src="../JavaScript/search.js"></script>
+    <script src="../JavaScript/mobile-nav.js"></script>
+</body>
+
+</html>

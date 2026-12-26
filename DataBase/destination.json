@@ -1,0 +1,1061 @@
+[
+    {
+        "id": "taj-mahal",
+        "name": "Taj Mahal",
+        "shortDesc": "An iconic 17th-century white marble mausoleum in Agra built by Mughal Emperor Shah Jahan.",
+        "longDesc": "The Taj Mahal is an iconic white-marble mausoleum in Agra, commissioned by Mughal emperor Shah Jahan in memory of his wife Mumtaz Mahal. Completed in the 17th century, the monument is admired for its balanced Mughal design, intricate marble inlay, calligraphy and carefully planned gardens. Set beside the Yamuna River, it forms part of a larger complex of buildings and courtyards. Visitors can explore the main mausoleum and its surroundings while appreciating how the monument's appearance changes with the light throughout the day.",
+        "categories": [
+            "Historical",
+            "Architecture"
+        ],
+        "isPopular": true,
+        "location": {
+            "city": "Agra",
+            "state": "Uttar Pradesh",
+            "country": "India"
+        },
+        "images": {
+            "thumbnail": "../Assets/destinations/Agra/tajmahal.jpg",
+            "hero": "../Assets/destinations/Agra/tajmahal.jpg",
+            "gallery": []
+        },
+        "overview": "Commissioned in 1631 in memory of Empress Mumtaz Mahal, this UNESCO World Heritage site blends Persian, Islamic, and Indian architecture into a symmetrical riverside complex. Beyond the main tomb, visitors explore a red sandstone mosque, a matching jawab hall, and manicured Mughal gardens divided by reflecting pools.",
+        "highlights": [
+            "Yamuna Riverfront: Positioned on the southern bank of the Yamuna River, framed by open river views and peaceful riverside terraces.",
+            "Mughal Heritage Hub: Located in Agra's historic Tajganj district, just 2.5 km from the UNESCO-listed Agra Fort.",
+            "Across-the-River Views: Directly faces Mehtab Bagh (Moonlight Garden) on the opposite riverbank for unobstructed sunset panoramas.",
+            "Easy City Access: Well-connected via Agra Cantt railway station (6 km away) and the Yamuna Expressway from Delhi."
+        ],
+        "keyfeatures": [
+            "Marble & Color Shifts: Made with Makrana marble that looks soft pink at dawn, bright white by day, and golden under moonlight.",
+            "Dome & Minarets: A central dome rising about 73 meters (240 feet) flanked by four corner minarets tilted slightly outward for earthquake safety.",
+            "Surface Craft: Floral pietra dura inlays using semi-precious stones alongside Quranic calligraphy.",
+            "Layout & Tombs: A 17-hectare (42-acre) complex with symmetrical gardens and reflecting pools; decorative cenotaphs sit inside while the actual graves lie in a lower chamber."
+        ],
+        "entryFees": [
+            "Indian / OCI: ₹50 base entry + ₹200 optional mausoleum access (₹250 total; ₹5 off online).",
+            "SAARC / BIMSTEC: ₹540 base entry + ₹200 mausoleum access (₹740 total).",
+            "Foreign Tourists: ₹1,100 base entry + ₹200 mausoleum access (₹1,300 total; ₹50 off online).",
+            "Children under 15: Free (all nationalities)."
+        ],
+        "timings": [
+            "openingTime: 30 minutes before sunrise",
+            "closingTime: 30 minutes before sunset",
+            "closedOn: Friday"
+        ],
+        "nearbyAttractions": [
+            {
+                "name": "Agra Fort",
+                "description": "A massive 16th-century red sandstone fortress.",
+                "image": "../Assets/destinations/Agra/agraFort.jpg",
+                "id": "agra-fort"
+            },
+            {
+                "name": "Mehtab Bagh",
+                "description": "A beautiful Mughal garden overlooking the Taj Mahal.",
+                "image": "../Assets/destinations/Agra/mehtabBagh.webp",
+                "id": "mehtab-bagh"
+            }
+        ],
+        "travelTips": [
+            "  Pack ultra-light: Only phones, small cameras, wallets, and water are allowed. Leave power banks, chargers, tripods, earphones, and food in the free gate lockers.",
+            " Pick the right gate: Use the East Gate for faster morning entry; use the West Gate later in the day. (South Gate is exit-only.)",
+            " Wear shoe covers: Visitors must wear shoe covers or go barefoot before stepping onto the white marble platform.",
+            " Hire licensed guides only: Check for official Ministry of Tourism or UP Tourism ID cards to avoid unlicensed touts.",
+            " Book online: Buy e-tickets on the Official Taj Mahal Ticketing Portal to skip counter lines and save up to ₹50."
+        ],
+        "funFacts": [
+            "The Taj Mahal changes colour depending on the lighting.",
+            "It took approximately 22 years to complete.",
+            "It is a UNESCO World Heritage Site."
+        ],
+        "bestTimeToVisit": "October to March"
+    },
+    {
+        "id": "elephanta-caves",
+        "name": "Elephanta Caves",
+        "shortDesc": "Ancient 6th-century rock-cut cave temples dedicated to Lord Shiva on an island off Mumbai.",
+        "longDesc": "Located on Elephanta Island in Mumbai Harbour, the Elephanta Caves are a group of rock-cut cave temples known for their monumental sculptures and links to the worship of Shiva. The main cave contains the celebrated Trimurti, a large sculptural representation of three aspects of the deity. The cave complex reflects the skill of early Indian rock-cut artisans, who shaped sacred spaces directly from solid rock. Reaching the island involves a ferry journey from the Mumbai waterfront, followed by a walk up to the caves.",
+        "categories": [
+            "Historical",
+            "Architecture"
+        ],
+        "isPopular": true,
+        "location": {
+            "city": "Mumbai",
+            "state": "Maharashtra",
+            "country": "India"
+        },
+        "images": {
+            "thumbnail": "../Assets/destinations/Mumbai/elephantaCaves.jpg",
+            "hero": "../Assets/destinations/Mumbai/elephantaCaves.jpg",
+            "gallery": []
+        },
+        "overview": "Carved out of solid basalt rock between the 5th and 7th centuries, this UNESCO World Heritage complex consists of five Hindu caves and two Buddhist caves on Gharapuri Island. Reaching the site combines a scenic one-hour harbor ferry ride with a climb up 120 stone steps lined with local craft stalls. Inside the main pillared hall, visitors explore monumental high-relief sculptures depicting legends of Lord Shiva.",
+        "highlights": [
+            "Mumbai Harbour Island: Situated on forested Gharapuri Island about 10 km east of the Gateway of India, accessible only by ferry.",
+            "Gateway of India Hub: Boats depart directly from Apollo Bunder in Colaba, placing the Taj Mahal Palace and Colaba Causeway right at the starting point.",
+            "Car-Free Hilltop Setting: Features two lush hillocks separated by a narrow valley with panoramic views of the Arabian Sea and Mumbai skyline.",
+            "Pier Toy Train Access: Connected from the island jetty to the base of the cave stairs via a narrow-gauge mini train along the waterfront."
+        ],
+        "keyfeatures": [
+            "Trimurti Sadashiva Sculpture: A colossal 7-meter (20-foot) three-faced bust representing Shiva as Creator, Preserver, and Destroyer.",
+            "Monolithic Basalt Architecture: Pillared assembly halls and a central lingam shrine carved straight out of living volcanic rock.",
+            "Mythological Relief Panels: Intricate carvings of Nataraja (Lord of Dance), Ardhanarishvara, and Ravana shaking Mount Kailash.",
+            "Cannon Hill Viewpoint: Twin historic Portuguese cannons perched at the summit overlooking Mumbai Harbour."
+        ],
+        "entryFees": [
+            "Indian, SAARC, and BIMSTEC Citizens: ₹40 at the counter (₹35 online via ASI).",
+            "Foreign Tourists: ₹600 at the counter (₹550 online via ASI).",
+            "Children under 15: Free for all nationalities.",
+            "Round-Trip Ferry (Gateway of India): ₹200 for Economy or ₹260–₹290 for Deluxe class (₹10 extra for upper deck).",
+            "Island Extras: ₹5–₹10 village entry fee, ₹10–₹20 for the optional pier toy train, and ₹25 for video cameras."
+        ],
+        "timings": [
+            "Cave Visiting Hours: 9:00 AM to 5:00 PM (Tuesday to Sunday).",
+            "Ferry Schedule: First boat leaves Gateway of India at 9:00 AM (every 30 minutes until ~3:00 PM); last return boat leaves the island around 5:30 PM.",
+            "Closed On: Monday (both the caves and ferry services are closed)."
+        ],
+        "nearbyAttractions": [
+            {
+                "name": "Gateway of India",
+                "description": "A famous waterfront monument in South Mumbai.",
+                "image": "../Assets/destinations/Mumbai/gatewayOfIndia.jpg",
+                "id": "gateway-of-india"
+            },
+            {
+                "name": "Colaba Causeway",
+                "description": "A popular shopping street known for its lively atmosphere.",
+                "image": "../Assets/destinations/Mumbai/colabaCauseway.jpg",
+                "id": "colaba-causeway"
+            }
+        ],
+        "travelTips": [
+            "Catch the 9:00 AM ferry: Arrive at the Gateway of India by 8:30 AM to beat long ticket queues and midday heat.",
+            "Carry small-denomination cash: Mobile network signal is weak on the island, making UPI unreliable for ferry, train, and stall payments.",
+            "Guard snacks from monkeys: Aggressive monkeys patrol the 120-step stairway and frequently snatch open food or water bottles.",
+            "Avoid peak monsoon months: Rough seas between June and September often delay or cancel ferry services."
+        ],
+        "funFacts": [
+            "The caves are a UNESCO World Heritage Site.",
+            "The famous Trimurti sculpture depicts three forms of Lord Shiva.",
+            "The island was formerly known as Gharapuri."
+        ],
+        "bestTimeToVisit": "November to February"
+    },
+    {
+        "id": "hawa-mahal",
+        "name": "Hawa Mahal",
+        "shortDesc": "An iconic five-story pink sandstone palace in Jaipur famed for its 953 honeycomb windows.",
+        "longDesc": "Hawa Mahal, or the Palace of Winds, is one of Jaipur's best-known landmarks. Built in 1799 for the royal household, its distinctive five-storey façade features rows of small windows and screened balconies. These openings helped air circulate through the building and allowed royal women to observe street life while remaining out of public view. Constructed mainly from pink and red sandstone, the palace forms part of Jaipur's historic urban landscape. Visitors can explore its compact interior and look out across the busy streets and rooftops of the old city.",
+        "categories": [
+            "Historical",
+            "Architecture"
+        ],
+        "isPopular": true,
+        "location": {
+            "city": "Jaipur",
+            "state": "Rajasthan",
+            "country": "India"
+        },
+        "images": {
+            "thumbnail": "../Assets/destinations/Jaipur/hawaMahal.jpg",
+            "hero": "../Assets/destinations/Jaipur/hawaMahal.jpg",
+            "gallery": []
+        },
+        "overview": "Built in 1799 by Maharaja Sawai Pratap Singh, Hawa Mahal is a towering five-story facade designed to resemble the crown of Lord Krishna. Its latticework windows allowed royal women to observe everyday street festivals without being seen from outside. Today, visitors climb sloped interior ramps through narrow corridors to enjoy sweeping views over Jaipur's bustling old city.",
+        "highlights": [
+            "Pink City Core: Set right on Badi Choupad in the heart of Jaipur's historic walled old city.",
+            "Royal Heritage Cluster: Located next door to the City Palace and Jantar Mantar, easily covered on a single walking route.",
+            "Johari & Bapu Bazaar Access: Surrounded by Jaipur's busiest traditional markets for jewelry, textiles, and Rajasthani handicrafts.",
+            "Iconic Streetfront View: Faces a lively main avenue with opposite rooftop cafes offering unobstructed front-facing photo angles."
+        ],
+        "keyfeatures": [
+            "953 Jharokha Windows: Intricate honeycomb casements adorned with delicate sandstone latticework and stained glass.",
+            "Natural Venturi Cooling: Cleverly engineered airflow channels push cool breezes through the chambers even during peak Rajasthan summers.",
+            "No-Stairs Ramp Design: Sloped stone ramps connect all five floors instead of steps, originally designed for easy palanquin movement.",
+            "Single-Room Depth: Measures just one room wide in most sections, standing 15 meters (50 feet) high without a traditional foundation."
+        ],
+        "entryFees": [
+            "Indian Citizens: ₹50 per person.",
+            "Foreign Tourists: ₹200 per person.",
+            "Indian Students: ₹10 (with valid student ID).",
+            "Foreign Students: ₹25 (with valid student ID).",
+            "Composite Jaipur Ticket: ₹300 (Indian) / ₹1,000 (Foreign) covering Hawa Mahal plus Amber Fort, Jantar Mantar, Nahargarh Fort, and Albert Hall Museum."
+        ],
+        "timings": [
+            "Opening Hours: 9:00 AM to 5:00 PM daily (open all 7 days of the week).",
+            "Best Photo Window: 8:00 AM to 9:30 AM when morning sunlight hits the eastern pink facade directly."
+        ],
+        "nearbyAttractions": [
+            {
+                "name": "City Palace",
+                "description": "A royal palace complex showcasing Jaipur's heritage.",
+                "image": "../Assets/destinations/Jaipur/cityPalace.jpg",
+                "id": "city-palace-jaipur"
+            },
+            {
+                "name": "Jantar Mantar",
+                "description": "An astronomical observatory and UNESCO World Heritage Site.",
+                "image": "../Assets/destinations/Jaipur/Jantar_Mantar_at_Jaipur.jpg",
+                "id": "jantar-mantar-jaipur"
+            }
+        ],
+        "travelTips": [
+            "Enter from the back: The iconic street-facing facade has no entrance; walk around to the rear courtyard gate to buy tickets and go inside.",
+            "Cross the street for photos: Head to the rooftop cafes across the main road (like Wind View Cafe or Tattoo Cafe) for the classic full-facade shot.",
+            "Wear comfortable footwear: The narrow stone ramps inside can get steep and slightly slippery.",
+            "Buy the composite ticket: If you plan to visit Amber Fort and Jantar Mantar the same day, the 2-day composite ticket saves money and skips ticket lines."
+        ],
+        "funFacts": [
+            "Hawa Mahal is also called the Palace of Winds.",
+            "It has 953 small windows.",
+            "The palace was designed to allow royal women to observe street life without being seen."
+        ],
+        "bestTimeToVisit": "October to March"
+    },
+    {
+        "id": "dudhsagar-falls",
+        "name": "Dudhsagar Falls",
+        "shortDesc": "A towering four-tiered waterfall in Goa plunging 310 meters through lush Western Ghats forest.",
+        "longDesc": "Dudhsagar Falls is a dramatic multi-tiered waterfall in the forested Western Ghats of Goa, close to the state's border with Karnataka. Its name means 'Sea of Milk', a reference to the white appearance of water cascading down the rocky cliff. The falls are surrounded by rich forest landscapes and are especially impressive during and after the monsoon season. Access arrangements can vary with weather and local regulations, so visitors should check current transport and entry conditions before planning a trip.",
+        "categories": [
+            "Nature",
+            "Adventure"
+        ],
+        "isPopular": true,
+        "location": {
+            "city": "Goa",
+            "state": "Goa",
+            "country": "India"
+        },
+        "images": {
+            "thumbnail": "../Assets/destinations/Goa/dudhsagarFalls.jpg",
+            "hero": "../Assets/destinations/Goa/dudhsagarFalls.jpg",
+            "gallery": []
+        },
+        "overview": "Named 'Sea of Milk' for its frothy white cascade, Dudhsagar Falls drops 310 meters along the Mandovi River through dense deciduous jungle. During the open season from October to May, visitors take a rugged 12 km off-road forest jeep safari crossing shallow streams, followed by a short walk over boulders to swim in the turquoise plunge pool at the base.",
+        "highlights": [
+            "Goa-Karnataka Border: Tucked inside Bhagwan Mahaveer Wildlife Sanctuary and Mollem National Park in South Goa, about 60 km from Panaji.",
+            "Iconic Railway Viaduct: Framed by a historic stone arched railway bridge on the Madgaon-Londa line where trains pass directly across the waterfall's face.",
+            "Collem Base Gateway: Reached from the transit village of Collem (Kulem), where visitors switch from private vehicles to authorized forest 4x4 jeeps.",
+            "Tambdi Surla & Spice Plantations: Close to the 12th-century Tambdi Surla Mahadev Temple and Ponda's spice farms for a full-day hinterland loop."
+        ],
+        "keyfeatures": [
+            "Four-Tiered 310-Meter Drop: Ranks among India's tallest waterfalls, spanning roughly 30 meters wide down a steep mountain cliff.",
+            "Off-Road Sanctuary Safari: A 40-minute 4x4 jeep ride through Bhagwan Mahaveer Wildlife Sanctuary with multiple forest stream crossings.",
+            "Natural Plunge Pool: A deep, boulder-lined swimming pool at the base where visitors can swim wearing mandatory life jackets.",
+            "Monsoon Train Spectacle: Between June and September, the cascade swells to massive volume and is viewable from passing trains."
+        ],
+        "entryFees": [
+            "Forest & Gate Entry Fees: ₹259 per person total (₹100 Forest Department entry, ₹50 GFDC fee, ₹59 GTDC fee, and ₹50 compulsory life jacket rental).",
+            "Shared 4x4 Jeep Safari: ₹600 per person for a 7-seater jeep (children aged 4 and above require a full seat).",
+            "Private Full Jeep Charter: ₹4,200 for up to 7 guests.",
+            "Still Camera Fee: ₹200 (professional video cameras charged separately).",
+            "Guided Forest Trek Package: ₹1,250 per person from Collem including lunch (limited daily slots)."
+        ],
+        "timings": [
+            "Collem Forest Gate Hours: 8:00 AM to 3:00 PM daily (admitted in hourly batches, capped at 280 jeep trips per day).",
+            "Waterfall Visit Duration: Strictly limited to 90 minutes from jeep drop-off to return (extra ₹300–₹500 per hour if delayed).",
+            "Open Safari Season: Early October to May (jeep safaris and swimming are closed from June to September due to monsoon flooding)."
+        ],
+        "nearbyAttractions": [
+            {
+                "id": "tambdi-surla-temple",
+                "name": "Tambdi Surla Temple",
+                "description": "An ancient stone temple surrounded by forest.",
+                "image": "../Assets/destinations/Goa/tambdiSurlaTemple.jpg"
+            },
+            {
+                "name": "Bhagwan Mahavir Wildlife Sanctuary",
+                "description": "A protected forest area rich in wildlife and biodiversity.",
+                "image": "../Assets/destinations/Goa/Bhagwan Mahavir Wildlife Sanctuary (8).jpg",
+                "id": "bhagwan-mahavir-sanctuary"
+            }
+        ],
+        "travelTips": [
+            "Book jeep slots online in advance: Reserve through the official GTDC portal ahead of time and arrive at Collem before 8:30 AM to beat queues.",
+            "Carry cash and dry clothes: Mobile signal is poor inside the forest for UPI payments, and there are no locked changing rooms at the base.",
+            "Never walk along the railway tracks: Trekking on the live railway tracks or getting off trains at Dudhsagar halt is strictly illegal and heavily fined.",
+            "Keep food bags sealed: Monkeys are common along the rocky trail and frequently snatch open snacks."
+        ],
+        "funFacts": [
+            "Dudhsagar translates to Sea of Milk.",
+            "The waterfall is approximately 310 metres tall.",
+            "It is located in the Western Ghats."
+        ],
+        "bestTimeToVisit": "October to February"
+    },
+    {
+        "id": "mysore-palace",
+        "name": "Mysore Palace",
+        "shortDesc": "An opulent Indo-Saracenic royal palace in Mysuru famed for its stained-glass halls and 97,000-bulb illumination.",
+        "longDesc": "Mysore Palace is a grand royal residence in the centre of Mysuru and one of the city's most recognised landmarks. The present palace, completed in the early twentieth century, blends Indo-Saracenic design with elements drawn from several architectural traditions. Its richly decorated halls, carved doors, stained glass, domes and courtyards reflect the ceremonial life of the former Wadiyar royal family. The palace is particularly well known for its illumination during special occasions and the Dasara festival, when the city celebrates its royal and cultural heritage.",
+        "categories": [
+            "Historical",
+            "Architecture"
+        ],
+        "isPopular": true,
+        "location": {
+            "city": "Mysuru",
+            "state": "Karnataka",
+            "country": "India"
+        },
+        "images": {
+            "thumbnail": "../Assets/destinations/Mysuru/mysorePalace.jpeg",
+            "hero": "../Assets/destinations/Mysuru/mysorePalace.jpeg",
+            "gallery": []
+        },
+        "overview": "Completed in 1912 as the official seat of the Wadiyar dynasty, Mysore Palace blends Hindu, Mughal, Rajput, and Gothic styles into one of India's grandest royal residences. Visitors walk barefoot through carved rosewood doorways, mirrored pavilions, and vibrant mosaic courtyards. On Sunday evenings and during the ten-day Dasara festival, nearly 100,000 incandescent bulbs light up every arch and dome against the night sky.",
+        "highlights": [
+            "Heart of Mysuru: Positioned right on Sayyaji Rao Road in central Mysuru, just 2 km from Mysuru Junction railway station.",
+            "Devaraja Market & Silk Hub: Steps away from the bustling Devaraja Market and government silk weaving factories for local spices, sandalwood, and Mysore silk.",
+            "Chamundi Hill Backdrop: Framed by Chamundi Hill and Chamundeshwari Temple rising 13 km southeast of the palace grounds.",
+            "Royal Circuit Access: Close to Jaganmohan Palace, Mysuru Zoo, and Karanji Lake for an easy full-day city loop."
+        ],
+        "keyfeatures": [
+            "Indo-Saracenic Architecture: Three-story granite facade topped with deep pink marble domes and a 145-foot five-story gold-plated central tower.",
+            "Kalyana Mantapa (Marriage Hall): An octagonal pavilion featuring stained-glass peacock ceilings and glazed English floor tiles.",
+            "Public & Private Durbar Halls: Ornate colonnaded halls lined with sculpted pillars, Belgian mirrors, and royal Wadiyar paintings.",
+            "97,000-Bulb Illumination: Massive exterior lighting grid that outlines the entire palace silhouette on Sunday nights and festival evenings."
+        ],
+        "entryFees": [
+            "Indian Adults: ₹100 to ₹120 per person (available online or at Varaha Gate).",
+            "Children (Ages 10–18, Indian & Foreign): ₹50 to ₹70 per person (children under 10 enter free).",
+            "Foreign Tourists: ₹1,000 per person (includes complimentary multilingual audio guide kit).",
+            "Sound & Light Show: ₹100 (Adults) / ₹40 (Children) for Kannada shows; ₹120 (Adults) / ₹50 (Children) for English shows.",
+            "Sunday & Festival Illumination: Free to watch from the palace forecourt."
+        ],
+        "timings": [
+            "Palace Visiting Hours: 10:00 AM to 5:30 PM daily (open all 7 days of the week).",
+            "Sunday & Public Holiday Illumination: 7:00 PM to 8:00 PM (extended to 7:00 PM – 10:00 PM nightly during Mysuru Dasara).",
+            "Sound & Light Show: 7:00 PM to 8:00 PM (Kannada on Mon–Wed; English on Thu–Sat; extra Kannada show Sat at 8:15 PM; closed Sundays)."
+        ],
+        "nearbyAttractions": [
+            {
+                "name": "Chamundi Hills",
+                "description": "A famous hill offering panoramic views of Mysuru.",
+                "image": "../Assets/destinations/Mysuru/chamumdiHills.jpg",
+                "id": "chamundi-hills"
+            },
+            {
+                "name": "St. Philomena's Church",
+                "description": "A beautiful neo-Gothic church in Mysuru.",
+                "image": "../Assets/destinations/Mysuru/stphilonemaChurch.jpg",
+                "id": "st-philomenas-church"
+            }
+        ],
+        "travelTips": [
+            "Enter via Varaha Gate: Public visitors must use the south-side Varaha Gate, where free shoe stands and camera custody counters are located.",
+            "No indoor photography: Cameras and mobile photography are strictly prohibited inside the palace chambers, though outdoor courtyard photos are allowed.",
+            "Arrive by 6:45 PM on Sundays: Grab a spot in the forecourt just before 7:00 PM to watch all 97,000 bulbs switch on simultaneously.",
+            "Plan for October Dasara: Visit during the ten-day Dasara festival to see the rare 280-kg solid gold royal throne on public display."
+        ],
+        "funFacts": [
+            "The palace is illuminated during special occasions.",
+            "It is the official residence of the former royal family of Mysore.",
+            "The palace is a major attraction during the Dasara festival."
+        ],
+        "bestTimeToVisit": "October to March"
+    },
+    {
+        "id": "agra-fort",
+        "name": "Agra Fort",
+        "shortDesc": "A massive 16th-century red sandstone Mughal fortress in Agra overlooking the Yamuna River.",
+        "longDesc": "Agra Fort is a historic red sandstone fortress on the banks of the Yamuna River, a short distance from the Taj Mahal. Much of the fort seen today was developed under Mughal emperor Akbar in the sixteenth century, with later rulers adding palaces, halls and other structures. Its high defensive walls enclose courtyards and buildings that reveal the changing tastes and power of the Mughal court. Visitors can explore selected sections and see how the fort combines military architecture with elegant royal spaces.",
+        "categories": [
+            "Historical",
+            "Architecture"
+        ],
+        "isPopular": false,
+        "location": {
+            "city": "Agra",
+            "state": "Uttar Pradesh",
+            "country": "India"
+        },
+        "images": {
+            "thumbnail": "../Assets/destinations/Agra/agraFort.jpg",
+            "hero": "../Assets/destinations/Agra/agraFort.jpg",
+            "gallery": []
+        },
+        "overview": "A grand 16th-century Mughal fortress and UNESCO World Heritage site on the banks of the Yamuna River, uniting formidable red sandstone defenses with intricate white marble royal palaces.",
+        "highlights": [
+            "Yamuna Riverfront Setting: Positioned along the right bank of the Yamuna River in central Agra, just 2.5 km northwest of the Taj Mahal.",
+            "Direct Taj Mahal Views: Offers clear panoramic views of the Taj Mahal across the river bend from the marble balconies of Musamman Burj.",
+            "Central Heritage Hub: Located near Jama Masjid, Kinari Bazaar, and Agra Fort railway station for easy half-day sightseeing.",
+            "Twin Monumental Gates: Dominated by the massive Amar Singh Gate (the public entrance) and the imposing Delhi Gate."
+        ],
+        "keyfeatures": [
+            "70-Foot Double Ramparts: Thick red sandstone walls spanning 2.5 km in perimeter, encircled by a deep moat and drawbridges.",
+            "Jahangiri Mahal: A sprawling red sandstone palace blending Central Asian and Hindu architectural brackets built for Akbar's son.",
+            "Khas Mahal & Sheesh Mahal: White marble royal chambers and a mirror-inlaid bathhouse reflecting Shah Jahan's signature marble aesthetic.",
+            "Diwan-i-Am & Diwan-i-Khas: Grand pillared halls used for public gatherings and private audiences with foreign dignitaries."
+        ],
+        "entryFees": [
+            "Indian, SAARC, and BIMSTEC Citizens: ₹50 at the counter (₹35 online via ASI).",
+            "Foreign Tourists: ₹650 at the counter (₹550 online via ASI; ₹600 with a same-day Taj Mahal ticket).",
+            "Children under 15: Free for all nationalities."
+        ],
+        "timings": [
+            "Opening Hours: 6:00 AM to 6:00 PM daily (sunrise to sunset).",
+            "Closed On: Open all 7 days of the week (including Fridays)."
+        ],
+        "nearbyAttractions": [
+            {
+                "id": "taj-mahal",
+                "name": "Taj Mahal",
+                "description": "Agra's iconic white-marble mausoleum.",
+                "image": "../Assets/destinations/Agra/tajmahal.jpg"
+            },
+            {
+                "id": "mehtab-bagh",
+                "name": "Mehtab Bagh",
+                "description": "A Mughal garden across the river with a view of the Taj Mahal.",
+                "image": "../Assets/destinations/Agra/mehtabBagh.webp"
+            }
+        ],
+        "travelTips": [
+            "Save your same-day Taj Mahal ticket: Foreign visitors get ₹50 off Agra Fort counter entry when showing a same-day Taj Mahal ticket.",
+            "Enter through Amar Singh Gate: The Delhi Gate is restricted to the Indian Army, so head straight to the south-side Amar Singh Gate.",
+            "Visit on Fridays: Since the Taj Mahal closes every Friday, Agra Fort makes the ideal Friday morning substitute.",
+            "Wear comfortable walking shoes: Only about 25% of the fort is open to tourists, yet the stone courtyards and ramps still cover a wide area."
+        ],
+        "funFacts": [
+            "Agra Fort was an important Mughal seat of power.",
+            "Its buildings reflect additions made by several Mughal rulers.",
+            "The fort is recognised as a UNESCO World Heritage Site."
+        ],
+        "bestTimeToVisit": "October to March"
+    },
+    {
+        "id": "mehtab-bagh",
+        "name": "Mehtab Bagh",
+        "shortDesc": "A serene Mughal charbagh garden across the Yamuna River offering sunset views of the Taj Mahal.",
+        "longDesc": "Mehtab Bagh is a historic garden complex on the opposite bank of the Yamuna River from the Taj Mahal. Its name is often translated as 'Moonlight Garden', and it is associated with the sequence of Mughal gardens laid out along the river. The garden provides a distinctive perspective of the Taj Mahal, with the monument framed by open space and the river landscape. Visitors come for the views, quieter atmosphere and opportunity to appreciate the relationship between the monument and its wider setting.",
+        "categories": [
+            "Historical",
+            "Nature"
+        ],
+        "isPopular": false,
+        "location": {
+            "city": "Agra",
+            "state": "Uttar Pradesh",
+            "country": "India"
+        },
+        "images": {
+            "thumbnail": "../Assets/destinations/Agra/mehtabBagh.webp",
+            "hero": "../Assets/destinations/Agra/mehtabBagh.webp",
+            "gallery": []
+        },
+        "overview": "A historic Mughal moonlight garden positioned directly opposite the Taj Mahal across the Yamuna River, prized for tranquil sunset views and mirror-like photography angles.",
+        "highlights": [
+            "Direct Taj Mahal Alignment: Positioned squarely across the Yamuna River on the exact north-south axis of the Taj Mahal.",
+            "Crowd-Free Sunset Viewpoint: Offers unobstructed golden-hour views of the monument's rear marble facade without heavy gate crowds.",
+            "Nagla Devjit Riverside Setting: Located about 8 km by road from Agra Fort via the Ambedkar Bridge on the river's quieter left bank.",
+            "Nearby Heritage Circuit: Sits close to Itmad-ud-Daula (Baby Taj) and Chini Ka Rauza for an easy east-bank afternoon loop."
+        ],
+        "keyfeatures": [
+            "Four-Part Charbagh Layout: Symmetrical 300-meter square garden divided by walkways, water channels, and fragrant Mughal-era plantings.",
+            "Large Octagonal Reflecting Pool: A southern riverfront tank designed to mirror the Taj Mahal's silhouette across the water.",
+            "Red Sandstone Corner Pavilion: Features the surviving southeastern octagonal domed tower along a 289-meter river wall.",
+            "Restored Mughal Flora: Planted with over 80 traditional species including ashoka, neem, hibiscus, citrus, and white night-blooming flowers."
+        ],
+        "entryFees": [
+            "Indian, SAARC, and BIMSTEC Citizens: ₹25 per person (₹20 online via ASI).",
+            "Foreign Tourists: ₹300 per person (₹250 online via ASI; exempt from the extra ₹500 ADA toll tax).",
+            "Children under 15: Free for all nationalities."
+        ],
+        "timings": [
+            "Opening Hours: Sunrise to sunset daily (approximately 6:00 AM to 6:00 PM depending on season).",
+            "Closed On: Open all 7 days of the week (including Fridays).",
+            "Best Photography Window: 4:30 PM to 6:00 PM for warm sunset light on the Taj Mahal."
+        ],
+        "nearbyAttractions": [
+            {
+                "id": "taj-mahal",
+                "name": "Taj Mahal",
+                "description": "Agra's iconic white-marble mausoleum.",
+                "image": "../Assets/destinations/Agra/tajmahal.jpg"
+            },
+            {
+                "id": "agra-fort",
+                "name": "Agra Fort",
+                "description": "A historic Mughal fortress with palaces and courtyards.",
+                "image": "../Assets/destinations/Agra/agraFort.jpg"
+            }
+        ],
+        "travelTips": [
+            "Visit on Fridays: Because the Taj Mahal closes every Friday, Mehtab Bagh is the best spot to view and photograph it on Fridays.",
+            "Arrive an hour before sunset: Reach by 4:30 PM to claim a spot along the southern riverfront railing before dusk.",
+            "Carry water and mosquito repellent: There are no food or drink stalls inside the garden, and riverside mosquitoes appear around sunset.",
+            "Arrange your return ride ahead: Auto-rickshaws can be scarce outside the gate after dark, so keep your driver waiting or pre-book a cab."
+        ],
+        "funFacts": [
+            "Mehtab Bagh means 'Moonlight Garden'.",
+            "The garden sits across the Yamuna from the Taj Mahal.",
+            "It forms part of Agra's historic Mughal riverfront landscape."
+        ],
+        "bestTimeToVisit": "October to March"
+    },
+    {
+        "id": "bhagwan-mahavir-sanctuary",
+        "name": "Bhagwan Mahavir Wildlife Sanctuary",
+        "shortDesc": "Goa's largest protected wildlife sanctuary spanning 240 square kilometers in the Western Ghats.",
+        "longDesc": "Bhagwan Mahavir Wildlife Sanctuary protects a large area of forest in eastern Goa, near Mollem and the foothills of the Western Ghats. Its landscapes include dense vegetation, streams and varied habitats that support a wide range of plant and animal life. The sanctuary is also associated with important natural and cultural attractions in the region, including Dudhsagar Falls and Tambdi Surla Temple. Visitors should follow designated routes and local conservation guidance, as access can depend on weather, permissions and management rules.",
+        "categories": [
+            "Nature",
+            "Adventure"
+        ],
+        "isPopular": false,
+        "location": {
+            "city": "Mollem",
+            "state": "Goa",
+            "country": "India"
+        },
+        "images": {
+            "thumbnail": "../Assets/destinations/Goa/Bhagwan Mahavir Wildlife Sanctuary (8).jpg",
+            "hero": "../Assets/destinations/Goa/Bhagwan Mahavir Wildlife Sanctuary (8).jpg",
+            "gallery": []
+        },
+        "overview": "Goa's largest wildlife reserve and home to Mollem National Park, offering rich Western Ghats biodiversity, forest trails, ancient Kadamba heritage, and access to Dudhsagar Falls [1.3.1, 1.3.3].",
+        "highlights": [
+            "Western Ghats Foothills: Located near Mollem along National Highway 4A, roughly 54 km east of Panaji on the Goa-Karnataka border [1.3.1, 1.3.3].",
+            "Mollem National Park Core: Encompasses a 107-square-kilometer core zone—the only national park in Goa—linking directly to Karnataka's Kali Tiger Reserve [1.3.1].",
+            "Dudhsagar & Tambdi Falls: Houses Goa's tallest four-tiered waterfall alongside secluded forest cascades and Devil's Canyon [1.2.3, 1.3.1].",
+            "12th-Century Tambdi Surla Temple: Sits 13 km from Mollem inside the forest, preserving Goa's oldest surviving Kadamba-era black basalt Shiva temple [1.3.1, 1.3.4]."
+        ],
+        "keyfeatures": [
+            "Diverse Forest Ecosystems: Protects West Coast tropical evergreen, semi-evergreen, and moist deciduous habitats with 722 flowering plant species [1.3.3, 1.3.6].",
+            "Rich Wildlife & Birdlife: Shelter for Indian gaur (Goa's state animal), leopards, sloth bears, Malabar giant squirrels, king cobras, and ruby-throated yellow bulbuls [1.3.1, 1.3.10].",
+            "Devil's Canyon Gorge: A dramatic fractured rock gorge where turbulent river currents carve through underwater passages [1.3.4].",
+            "Sunset Point & Forest Trails: Elevated Western Ghats viewpoints offering sweeping valley panoramas and guided nature-trekking routes [1.2.3, 1.3.4]."
+        ],
+        "entryFees": [
+            "Sanctuary Gate Entry: ₹20 to ₹100 per adult and ₹10 per child (varies by Mollem main gate vs. national park circuit) [1.2.1, 1.2.4].",
+            "Camera & Vehicle Entry: ₹30 for still cameras, ₹150 for video cameras, ₹40 for two-wheelers, and ₹100–₹120 for cars [1.2.1, 1.2.4].",
+            "Dudhsagar Jeep Safari (from Collem): ₹600 per person for a shared 7-seater forest jeep plus ₹259 per person in forest and life-jacket fees."
+        ],
+        "timings": [
+            "Sanctuary Visiting Hours: 8:00 AM to 5:30 PM daily [1.2.1, 1.2.6].",
+            "Closed On: Open all 7 days of the week (Dudhsagar jeep safaris close from June to September during monsoon) [1.2.3, 1.2.4]."
+        ],
+        "nearbyAttractions": [
+            {
+                "id": "dudhsagar-falls",
+                "name": "Dudhsagar Falls",
+                "description": "A spectacular waterfall in the Western Ghats.",
+                "image": "../Assets/destinations/Goa/dudhsagarFalls.jpg"
+            },
+            {
+                "id": "tambdi-surla-temple",
+                "name": "Tambdi Surla Temple",
+                "description": "An ancient stone temple set within forest.",
+                "image": "../Assets/destinations/Goa/tambdiSurlaTemple.jpg"
+            }
+        ],
+        "travelTips": [
+            "Visit early morning or late afternoon: Wildlife and bird sightings peak between 8:00 AM and 10:00 AM or after 4:00 PM [1.2.1, 1.3.1].",
+            "Carry insect repellent and cash: Mosquitoes and leeches are common in humid forest patches, and mobile connectivity inside the park is unreliable [1.2.3, 1.3.1].",
+            "Hire a local forest guide: Thick forest canopy makes spotting animals tricky without a trained tracker from the Mollem Nature Interpretation Centre [1.2.1, 1.3.4].",
+            "Check seasonal access: General sanctuary drives stay open year-round, but off-road river crossings to Dudhsagar run only from October to May [1.2.4]."
+        ],
+        "funFacts": [
+            "The sanctuary lies in the Western Ghats biodiversity region.",
+            "It includes a range of forest habitats.",
+            "Dudhsagar Falls is a well-known attraction associated with the area."
+        ],
+        "bestTimeToVisit": "November to February"
+    },
+    {
+        "id": "tambdi-surla-temple",
+        "name": "Tambdi Surla Temple",
+        "shortDesc": "Goa's oldest surviving 12th-century black basalt Shiva temple hidden inside the Western Ghats forest.",
+        "longDesc": "Tambdi Surla Temple is a small but remarkable medieval Shaivite temple set amid the forests of eastern Goa. Built from dark basalt, it is admired for its compact design, carved stone details and relatively simple exterior compared with many larger temple complexes. The temple is dedicated to Lord Shiva and is an important surviving example of early temple architecture in the region. Its quiet forest setting adds to the sense of discovery, making the journey there part of the experience as well as the visit itself.",
+        "categories": [
+            "Historical",
+            "Architecture",
+            "Religious"
+        ],
+        "isPopular": false,
+        "location": {
+            "city": "Mollem",
+            "state": "Goa",
+            "country": "India"
+        },
+        "images": {
+            "thumbnail": "../Assets/destinations/Goa/tambdiSurlaTemple.jpg",
+            "hero": "../Assets/destinations/Goa/tambdiSurlaTemple.jpg",
+            "gallery": []
+        },
+        "overview": "A 12th-century Kadamba-Yadava style Shiva temple tucked deep inside Goa's Bhagwan Mahaveer Wildlife Sanctuary, celebrated as the oldest surviving stone temple in the state.",
+        "highlights": [
+            "Deep Western Ghats Clearing: Tucked inside the northeastern edge of Bhagwan Mahaveer Wildlife Sanctuary at the foot of the Anmod Ghat, roughly 65 km east of Panaji.",
+            "Surla Riverfront Steps: Positioned right beside the flowing Surla (Ragado) river, reached via a short flight of stone steps used for ritual bathing.",
+            "Tambdi Surla Waterfall Trailhead: Serves as the starting point for a scenic 90-minute forest trek to the 50-meter Tambdi Surla Waterfall.",
+            "Uncommercialized Forest Setting: Surrounded by dense tropical jungle far from Goa's busy beaches, with virtually no commercial stalls around the shrine."
+        ],
+        "keyfeatures": [
+            "Black Basalt Kadamba Architecture: Built from dark grey-black basalt stone in the Kadamba-Yadava style with a three-tiered tapered tower and plain sloping stone roof slabs.",
+            "Carved Pillared Mandapa: Features four matching stone pillars adorned with elephant carvings, Ashtakona lotus ceiling medallions, and pierced stone screens.",
+            "Headless Nandi & Sanctum Linga: Houses a central headless Nandi statue in the main pillared hall leading into the garbhagriha sanctum with an east-facing Shiva linga.",
+            "Deity Bas-Reliefs: Detailed side-wall panels depicting Lord Shiva, Lord Vishnu, and Lord Brahma alongside their consorts."
+        ],
+        "entryFees": [
+            "Temple Entry: Free for all visitors (Indian and foreign).",
+            "Wildlife Sanctuary Vehicle Fee: ₹20 to ₹100 for cars and ₹40 for two-wheelers at the sanctuary forest checkpost.",
+            "Camera Fee: ₹25 for still cameras (photography inside the dimly lit inner sanctum is prohibited)."
+        ],
+        "timings": [
+            "Temple Visiting Hours: 8:30 AM to 5:30 PM daily (early morning darshan begins around 7:00 AM).",
+            "Closed On: Open all 7 days of the week (busiest during Maha Shivaratri celebrations)."
+        ],
+        "nearbyAttractions": [
+            {
+                "id": "bhagwan-mahavir-sanctuary",
+                "name": "Bhagwan Mahavir Wildlife Sanctuary",
+                "description": "A protected forest landscape in eastern Goa.",
+                "image": "../Assets/destinations/Goa/Bhagwan Mahavir Wildlife Sanctuary (8).jpg"
+            },
+            {
+                "id": "dudhsagar-falls",
+                "name": "Dudhsagar Falls",
+                "description": "A dramatic waterfall in the forested Western Ghats.",
+                "image": "../Assets/destinations/Goa/dudhsagarFalls.jpg"
+            }
+        ],
+        "travelTips": [
+            "Dress modestly and remove footwear: Because it is an active Hindu shrine, cover shoulders and knees and leave shoes outside before entering.",
+            "Download offline maps and carry cash: Mobile signal drops completely inside the surrounding forest sanctuary, and there are no nearby shops or ATMs.",
+            "Visit early in the morning: Arrive before 9:30 AM to watch morning sunlight hit the east-facing shrine and enjoy quiet forest birdlife.",
+            "Watch out for monkeys and slippery trails: Troops of monkeys roam the clearing, and stone paths get slick between June and September."
+        ],
+        "funFacts": [
+            "The temple is dedicated to Lord Shiva.",
+            "It is built mainly from dark basalt.",
+            "Its forest setting makes it a distinctive heritage site in Goa."
+        ],
+        "bestTimeToVisit": "November to February"
+    },
+    {
+        "id": "city-palace-jaipur",
+        "name": "City Palace",
+        "shortDesc": "A grand 18th-century royal palace complex in Jaipur blending Rajput, Mughal, and European styles.",
+        "longDesc": "Jaipur's City Palace is a large royal complex closely connected with the city's history since its foundation in the eighteenth century. Its courtyards, gateways, halls and palace buildings bring together Rajput and Mughal design influences, while parts of the complex remain associated with the former royal family. Museums and displayed collections offer visitors a look at royal clothing, arms, artefacts and ceremonial objects. The palace stands within Jaipur's historic centre, making it a useful stop when exploring the surrounding heritage district.",
+        "categories": [
+            "Historical",
+            "Architecture"
+        ],
+        "isPopular": true,
+        "location": {
+            "city": "Jaipur",
+            "state": "Rajasthan",
+            "country": "India"
+        },
+        "images": {
+            "thumbnail": "../Assets/destinations/Jaipur/cityPalace.jpg",
+            "hero": "../Assets/destinations/Jaipur/cityPalace.jpg",
+            "gallery": []
+        },
+        "overview": "A sprawling 18th-century royal complex in central Jaipur uniting Rajput and Mughal architecture, home to iconic seasonal gates, royal museums, and the residence of the Jaipur royal family.",
+        "highlights": [
+            "Pink City Geographic Center: Occupies one-seventh of Jaipur's walled Old City, sitting directly beside Jantar Mantar and steps from Hawa Mahal.",
+            "Walking-Distance Heritage Hub: Easily paired on foot with Jantar Mantar, Hawa Mahal, Govind Dev Ji Temple, and Johari Bazaar.",
+            "Grand Ceremonial Entrances: Accessed primarily via Sireh Deori Gate and Virendra Pol into interconnected courtyards.",
+            "Active Royal Residence: Centered around the seven-story Chandra Mahal, where members of the erstwhile Jaipur royal family still reside."
+        ],
+        "keyfeatures": [
+            "Pritam Niwas Chowk & Four Gates: An inner courtyard famous for four ornate gates representing the seasons—Lotus Gate, Peacock Gate, Rose Gate, and Green Gate.",
+            "Mubarak Mahal & Textile Gallery: An Indo-Saracenic reception pavilion displaying centuries-old royal garments, Banarasi saris, and pashmina shawls.",
+            "Diwan-i-Khas & Silver Urns: An open marble-floored Hall of Private Audience housing two colossal 1.6-meter sterling silver vessels.",
+            "Sileh Khana (Armory Museum): Displays rare Mughal and Rajput swords, inlaid daggers, shields, and antique firearms inside Anand Mahal."
+        ],
+        "entryFees": [
+            "Indian Citizens (Standard Palace & Museum): ₹300 for adults, ₹150 for children (ages 5–12) and students with ID.",
+            "Foreign Tourists (Standard Palace & Museum): ₹1,000 for adults, ₹600 for children (ages 5–12) and students with ID.",
+            "Royal Grandeur Guided Tour (Includes Private Chandra Mahal Rooms): ₹1,500 for Indian adults (₹1,000 child) and ₹3,500 to ₹4,000 for foreign adults (₹2,000 child).",
+            "Night Viewing Ticket: ₹500 for Indian visitors and ₹1,000 for foreign visitors.",
+            "Children under 5: Free for all nationalities."
+        ],
+        "timings": [
+            "Daytime Visiting Hours: 9:30 AM to 5:00 PM daily (ticket counters close around 4:30 PM).",
+            "Night Viewing Hours: 7:00 PM to 10:00 PM daily.",
+            "Closed On: Open all 7 days of the week."
+        ],
+        "nearbyAttractions": [
+            {
+                "id": "hawa-mahal",
+                "name": "Hawa Mahal",
+                "description": "Jaipur's famous Palace of Winds.",
+                "image": "../Assets/destinations/Jaipur/hawaMahal.jpg"
+            },
+            {
+                "id": "jantar-mantar-jaipur",
+                "name": "Jantar Mantar",
+                "description": "A historic astronomical observatory with monumental instruments.",
+                "image": "../Assets/destinations/Jaipur/Jantar_Mantar_at_Jaipur.jpg"
+            }
+        ],
+        "travelTips": [
+            "Arrive right at 9:30 AM: Visiting early lets you photograph the Peacock Gate and Pritam Niwas Chowk before tour groups crowd the courtyard.",
+            "Upgrade for Chandra Mahal interiors: Standard tickets cover the outer courtyards and museums; book the Royal Grandeur pass if you want access to the mirrored Sukh Niwas and Chhavi Niwas rooms.",
+            "Keep your ticket handy inside: Security checks tickets separately at multiple museum halls and courtyard gates.",
+            "Note camera restrictions: Photography is allowed in open courtyards, but strictly prohibited inside the textile, art, and armory galleries."
+        ],
+        "funFacts": [
+            "The palace complex dates back to Jaipur's early history.",
+            "Its design combines Rajput and Mughal influences.",
+            "Parts remain associated with Jaipur's former royal household."
+        ],
+        "bestTimeToVisit": "October to March"
+    },
+    {
+        "id": "jantar-mantar-jaipur",
+        "name": "Jantar Mantar",
+        "shortDesc": "An 18th-century open-air astronomical observatory in Jaipur housing the world's largest stone sundial.",
+        "longDesc": "Jantar Mantar in Jaipur is an eighteenth-century astronomical observatory built under the patronage of Maharaja Sawai Jai Singh II. Its collection of large masonry instruments was designed to observe celestial positions, measure time and support astronomical calculations. The instruments are notable for their scale and carefully considered geometry, turning scientific tools into striking architectural forms. The Jaipur observatory is recognised as a UNESCO World Heritage Site and offers visitors an unusual look at the history of astronomy and scientific observation in India.",
+        "categories": [
+            "Historical",
+            "Science",
+            "Architecture"
+        ],
+        "isPopular": false,
+        "location": {
+            "city": "Jaipur",
+            "state": "Rajasthan",
+            "country": "India"
+        },
+        "images": {
+            "thumbnail": "../Assets/destinations/Jaipur/Jantar_Mantar_at_Jaipur.jpg",
+            "hero": "../Assets/destinations/Jaipur/Jantar_Mantar_at_Jaipur.jpg",
+            "gallery": []
+        },
+        "overview": "A UNESCO-listed 18th-century royal observatory in central Jaipur featuring 19 giant masonry astronomical instruments, including the world's largest stone sundial.",
+        "highlights": [
+            "Pink City Royal Cluster: Located right beside the City Palace and steps from Hawa Mahal in the heart of Jaipur's walled Old City.",
+            "Walking-Distance Heritage Route: Easily combined on foot with City Palace, Hawa Mahal, Tripolia Gate, and Johari Bazaar.",
+            "Open-Air Sculptural Courtyard: Spread across a landscaped 1.87-hectare walled compound of cream and terracotta-toned stone structures.",
+            "Central Transit Access: Situated roughly 2 km from Badi Choupad Metro Station and 5 km from Jaipur Junction railway station."
+        ],
+        "keyfeatures": [
+            "Vrihat Samrat Yantra: Standing 27 meters tall, the world's largest stone sundial tells local Jaipur time to an accuracy of two seconds.",
+            "Jai Prakash Yantra: Twin sunken hemispherical marble bowls mapped with celestial coordinates for tracking the sun and constellations.",
+            "Rashi Valaya Yantra: Twelve distinct masonry instruments aligned to each zodiac constellation to measure celestial latitudes and longitudes.",
+            "Ram Yantra & Nadivalaya: Cylindrical and dual-faced circular dials built to measure planetary altitudes and track the sun across northern and southern hemispheres."
+        ],
+        "entryFees": [
+            "Indian Citizens: ₹100 per adult and ₹50 for Indian students with valid ID.",
+            "Foreign Tourists: ₹600 per adult and ₹300 for foreign students with valid ID.",
+            "Children under 7: Free for all nationalities.",
+            "Jaipur 2-Day Composite Ticket: ₹550 (Indian) / ₹1,700 (Foreign), covering Jantar Mantar, Hawa Mahal, Amber Fort, Nahargarh Fort, and Albert Hall Museum."
+        ],
+        "timings": [
+            "Opening Hours: 9:00 AM to 4:30 PM daily (extended up to 7:00 PM during peak tourist seasons; last entry 30 minutes before closing).",
+            "Closed On: Open all 7 days of the week (closed only on Dhulandi / Holi)."
+        ],
+        "nearbyAttractions": [
+            {
+                "id": "city-palace-jaipur",
+                "name": "City Palace",
+                "description": "A historic royal palace complex in Jaipur's old city.",
+                "image": "../Assets/destinations/Jaipur/cityPalace.jpg"
+            },
+            {
+                "id": "hawa-mahal",
+                "name": "Hawa Mahal",
+                "description": "The Palace of Winds, famous for its distinctive façade.",
+                "image": "../Assets/destinations/Jaipur/hawaMahal.jpg"
+            }
+        ],
+        "travelTips": [
+            "Visit around midday for sundial readings: Arriving near 12:00 PM lets you watch the shadow move visibly across the Samrat Yantra scale.",
+            "Hire a licensed guide or audio guide: Without an explanation of the geometric scales, it is easy to miss how the 19 instruments actually work.",
+            "Bring sunglasses and sun protection: The open courtyard has minimal shade and bright marble glare during afternoon hours.",
+            "Account for the 20-minute time offset: The sundial reads local Jaipur solar time, which runs roughly 20 minutes behind Indian Standard Time."
+        ],
+        "funFacts": [
+            "The observatory was built under Maharaja Sawai Jai Singh II.",
+            "Its instruments were designed for astronomical observation and timekeeping.",
+            "The Jaipur site is on the UNESCO World Heritage list."
+        ],
+        "bestTimeToVisit": "October to March"
+    },
+    {
+        "id": "colaba-causeway",
+        "name": "Colaba Causeway",
+        "shortDesc": "Mumbai's vibrant heritage shopping boulevard in South Mumbai packed with street stalls, boutiques, and iconic cafes.",
+        "longDesc": "Colaba Causeway, officially known as Shahid Bhagat Singh Road, is one of South Mumbai's best-known shopping and street-life destinations. The busy stretch is lined with shops, pavement stalls, cafés and restaurants, offering everything from clothing and accessories to souvenirs and everyday goods. Its atmosphere comes from the mix of local shoppers, visitors and historic neighbourhood streets. The area is also close to several major South Mumbai landmarks, making it easy to combine a visit with a walk around the waterfront and nearby heritage district.",
+        "categories": [
+            "Shopping",
+            "Culture"
+        ],
+        "isPopular": false,
+        "location": {
+            "city": "Mumbai",
+            "state": "Maharashtra",
+            "country": "India"
+        },
+        "images": {
+            "thumbnail": "../Assets/destinations/Mumbai/colabaCauseway.jpg",
+            "hero": "../Assets/destinations/Mumbai/colabaCauseway.jpg",
+            "gallery": []
+        },
+        "overview": "A lively South Mumbai commercial promenade famous for street-side bargain shopping, colonial-era architecture, and legendary cafes just steps from the Gateway of India.",
+        "highlights": [
+            "South Mumbai Heritage Stretch: Runs along Shahid Bhagat Singh Marg from Regal Cinema down toward Cuffe Parade and Sassoon Dock.",
+            "Steps from Gateway of India: Located just a 5-minute walk from the Gateway of India, Taj Mahal Palace Hotel, and Apollo Bunder ferry pier.",
+            "Kala Ghoda & Fort Proximity: Connects directly to Mumbai's art district, Prince of Wales Museum (CSMVS), and Churchgate/CSMT stations.",
+            "Colonial Streetscape: Framed by Victorian and Indo-Saracenic heritage buildings with shaded ground-floor arcades."
+        ],
+        "keyfeatures": [
+            "Bustling Pavement Bazaars: Open-air stalls selling oxidized silver jewelry, Kolhapuri chappals, embroidered bags, brass antiques, and boho apparel.",
+            "Iconic Heritage Cafes: Home to historic institutions like Leopold Cafe (1871), Cafe Mondegar with Mario Miranda murals, and Bagdadi.",
+            "Boutiques & Bookstores: Features curated designer flagship stores alongside secondhand pavement bookstalls and vintage vinyl shops.",
+            "Vibrant Evening Atmosphere: Transforms into a lively pedestrian hub in the late afternoon as locals, students, and international travelers mingle."
+        ],
+        "entryFees": [
+            "Street Entry: Free for all visitors (open public thoroughfare).",
+            "Shopping & Dining Budget: Street accessories start around ₹100–₹300, while sit-down meals at heritage cafes typically cost ₹600–₹1,200 per person."
+        ],
+        "timings": [
+            "Street Stalls Hours: 10:30 AM to 10:00 PM daily (most pavement vendors finish setting up after 11:00 AM).",
+            "Cafes & Restaurants: Typically open from 7:30 AM or 8:00 AM until midnight.",
+            "Closed On: Open all 7 days of the week (Sunday evenings are the liveliest)."
+        ],
+        "nearbyAttractions": [
+            {
+                "id": "gateway-of-india",
+                "name": "Gateway of India",
+                "description": "Mumbai's iconic waterfront monument.",
+                "image": "../Assets/destinations/Mumbai/gatewayOfIndia.jpg"
+            },
+            {
+                "id": "elephanta-caves",
+                "name": "Elephanta Caves",
+                "description": "Historic rock-cut cave temples reached by ferry.",
+                "image": "../Assets/destinations/Mumbai/elephantaCaves.jpg"
+            }
+        ],
+        "travelTips": [
+            "Bargain confidently at street stalls: Vendors expect negotiation—start by offering roughly 40% to 50% of the initial quoted price.",
+            "Carry small-denomination cash: While many stalls accept UPI, smaller vendors often prefer cash for quick ₹100–₹300 purchases.",
+            "Visit between 4:30 PM and 8:30 PM: Afternoon heat fades, fairy lights turn on, and all stalls and cafes are in full swing.",
+            "Keep bags zipped in crowds: Sidewalks get tightly packed on weekends, so keep phones and wallets in front pockets or cross-body bags."
+        ],
+        "funFacts": [
+            "The road is also known as Shahid Bhagat Singh Road.",
+            "It is one of South Mumbai's best-known shopping areas.",
+            "It is close to the Gateway of India and the waterfront."
+        ],
+        "bestTimeToVisit": "November to February"
+    },
+    {
+        "id": "gateway-of-india",
+        "name": "Gateway of India",
+        "shortDesc": "Mumbai's iconic 26-meter basalt waterfront arch built in 1924 overlooking the Arabian Sea.",
+        "longDesc": "The Gateway of India is one of Mumbai's most recognisable waterfront landmarks, standing beside the harbour in the Colaba district. Built in the early twentieth century, the basalt arch combines architectural influences associated with Indo-Saracenic design and commemorates the visit of King George V and Queen Mary to India. Over time, it became a prominent symbol of the city and a gathering place for residents and visitors. The open waterfront setting offers views of the harbour and serves as a departure point for boats travelling to nearby Elephanta Island.",
+        "categories": [
+            "Historical",
+            "Architecture"
+        ],
+        "isPopular": false,
+        "location": {
+            "city": "Mumbai",
+            "state": "Maharashtra",
+            "country": "India"
+        },
+        "images": {
+            "thumbnail": "../Assets/destinations/Mumbai/gatewayOfIndia.jpg",
+            "hero": "../Assets/destinations/Mumbai/gatewayOfIndia.jpg",
+            "gallery": []
+        },
+        "overview": "A monumental 26-meter Indo-Saracenic stone arch on Mumbai's Apollo Bunder waterfront, standing as both the city's signature landmark and the ferry hub for Elephanta Caves.",
+        "highlights": [
+            "Apollo Bunder Waterfront: Positioned at the southern tip of Colaba overlooking Mumbai Harbour and the Arabian Sea.",
+            "Taj Mahal Palace Backdrop: Faces the historic Taj Mahal Palace Hotel directly across the paved stone plaza.",
+            "Elephanta Caves Ferry Pier: Serves as the primary boarding jetty for boats heading to Elephanta Island, Mandwa, and Alibaug.",
+            "South Mumbai Walking Hub: Located just a 5-minute walk from Colaba Causeway and minutes from Kala Ghoda and CSMT."
+        ],
+        "keyfeatures": [
+            "26-Meter Basalt Triumphal Arch: Built from local yellow Kharodi basalt and reinforced concrete, topped with a central dome 15 meters in diameter.",
+            "Indo-Saracenic Latticework: Features four corner turrets and intricate stone jali screens inspired by 16th-century Gujarati architecture.",
+            "Harbourfront Promenade: Expansive open-air plaza lined with sea walls, historic bronze statues of Chhatrapati Shivaji Maharaj and Swami Vivekananda.",
+            "Evening Floodlight Illumination: Lit up with warm golden spotlights after sunset against the dark harbor water."
+        ],
+        "entryFees": [
+            "Monument & Plaza Entry: Free for all visitors (Indian and foreign).",
+            "Optional Harbour Boat Rides: ₹100 to ₹150 per person for a short 30-minute harbor cruise; ₹200 to ₹290 round-trip for Elephanta Caves ferries."
+        ],
+        "timings": [
+            "Opening Hours: Open 24 hours daily (open all 7 days of the week).",
+            "Best Visit Windows: 6:30 AM to 8:30 AM for peaceful sunrise views, or 5:30 PM to 8:00 PM for cool sea breeze and evening lights."
+        ],
+        "nearbyAttractions": [
+            {
+                "id": "colaba-causeway",
+                "name": "Colaba Causeway",
+                "description": "A lively shopping street with cafés and pavement stalls.",
+                "image": "../Assets/destinations/Mumbai/colabaCauseway.jpg"
+            },
+            {
+                "id": "elephanta-caves",
+                "name": "Elephanta Caves",
+                "description": "A UNESCO-listed group of rock-cut cave temples on an island.",
+                "image": "../Assets/destinations/Mumbai/elephantaCaves.jpg"
+            }
+        ],
+        "travelTips": [
+            "Arrive at sunrise for crowd-free photos: By late morning, the plaza fills with tour groups, ferry passengers, and street photographers.",
+            "Watch out for unlicensed photo touts: Freelance photographers often snap unsolicited pictures and charge steep print rates—confirm prices upfront if you want one.",
+            "Pack light for security screening: Visitors pass through bag scanners and metal detectors before entering the main plaza.",
+            "Pair with a morning Elephanta ferry: Catch the 9:00 AM boat right from the adjacent jetty before returning for lunch at Colaba Causeway."
+        ],
+        "funFacts": [
+            "The monument was completed in the early twentieth century.",
+            "It stands in the Colaba area beside Mumbai Harbour.",
+            "It is a popular departure point for ferries to Elephanta Island."
+        ],
+        "bestTimeToVisit": "November to February"
+    },
+    {
+        "id": "chamundi-hills",
+        "name": "Chamundi Hills",
+        "shortDesc": "A sacred hilltop overlooking Mysuru crowned by the ancient Sri Chamundeshwari Temple and a giant monolithic Nandi statue.",
+        "longDesc": "Chamundi Hills rises above Mysuru and is an important religious and cultural landmark for the region. The hill is best known for the Chamundeshwari Temple near its summit, which is dedicated to the goddess Chamundeshwari and draws pilgrims throughout the year. Visitors also come for the elevated views across the city and surrounding countryside. The route up the hill includes a winding road and a traditional flight of steps, making the journey part of the experience. As a place of worship, visitors should dress and behave respectfully.",
+        "categories": [
+            "Nature",
+            "Religious",
+            "Culture"
+        ],
+        "isPopular": false,
+        "location": {
+            "city": "Mysuru",
+            "state": "Karnataka",
+            "country": "India"
+        },
+        "images": {
+            "thumbnail": "../Assets/destinations/Mysuru/chamumdiHills.jpg",
+            "hero": "../Assets/destinations/Mysuru/chamumdiHills.jpg",
+            "gallery": []
+        },
+        "overview": "A sacred 1,060-meter hilltop landmark 13 km from Mysuru featuring the historic Sri Chamundeshwari Temple, a 1,008-step stone stairway, a giant monolithic Nandi statue, and panoramic city views.",
+        "highlights": [
+            "Southeastern Mysuru Ridge: Located about 13 km east of central Mysuru, connected via a scenic winding ghat road and regular KSRTC city buses.",
+            "1,008-Step Heritage Stairway: An ancient stone staircase starting at the foothills that takes roughly 45 to 60 minutes to climb on foot.",
+            "Panoramic City Overlook: Viewpoints near the summit look directly across Mysuru Palace, Lalitha Mahal Palace, Karanji Lake, and Kukkarahalli Lake.",
+            "613-Hectare Reserve Forest: Surrounded by protected dry deciduous forest home to over 440 plant species, 190 bird species, and native wildlife."
+        ],
+        "keyfeatures": [
+            "Sri Chamundeshwari Temple: An ancient Dravidian-style temple featuring a seven-tiered golden-hued gopuram tower rebuilt in 1827 by Krishnaraja Wodeyar III.",
+            "Colossal Monolithic Nandi: A 16-foot-tall, 25-foot-long granite bull statue carved from a single boulder in 1659, positioned around the 700th step.",
+            "Mahishasura Statue: A vibrant, larger-than-life sculpture of the demon Mahishasura holding a sword and cobra right outside the main temple plaza.",
+            "Mahabaleshwara Temple: An older 8th–10th century Hoysala and Ganga-era Shiva temple sitting just beside the main Chamundeshwari shrine."
+        ],
+        "entryFees": [
+            "Hill & General Temple Darshan: Free for all visitors (Indian and foreign).",
+            "Special Entry Darshan: ₹50 or ₹200 per person (booked online via the official Sri Chamundeshwari Development Authority portal).",
+            "VIP Fast-Track Darshan: ₹1,000 per person (includes priority entry via Gate No. 2).",
+            "Battery-Operated Car (for seniors and differently-abled): ₹30 per person at the summit."
+        ],
+        "timings": [
+            "Morning Darshan & Pooja: 7:30 AM to 2:00 PM daily (morning Abhisheka runs 6:00 AM to 7:30 AM; 5:00 AM to 6:30 AM on Fridays).",
+            "Afternoon & Evening Darshan: 3:30 PM to 6:00 PM and 7:30 PM to 9:00 PM daily (closed during afternoon and twilight ritual breaks).",
+            "Closed On: Open all 7 days of the week (step path and secondary hill roads are best avoided after sunset)."
+        ],
+        "nearbyAttractions": [
+            {
+                "id": "mysore-palace",
+                "name": "Mysore Palace",
+                "description": "A grand royal residence known for its architecture.",
+                "image": "../Assets/destinations/Mysuru/mysorePalace.jpeg"
+            },
+            {
+                "id": "st-philomenas-church",
+                "name": "St. Philomena's Church",
+                "description": "A neo-Gothic church and prominent Mysuru landmark.",
+                "image": "../Assets/destinations/Mysuru/stphilonemaChurch.jpg"
+            }
+        ],
+        "travelTips": [
+            "Respect the strict No-Plastic Zone: Plastic carry bags and single-use wrappers are banned across Chamundi Hills and checked at the base.",
+            "Climb the steps early in the morning: Start before 7:30 AM for cool air, shorter darshan queues, and clear morning views over Mysuru.",
+            "Keep food out of sight: Troops of monkeys patrol the 1,008 steps and temple plaza and quickly snatch open snacks or bags.",
+            "Expect traffic restrictions on Ashada Fridays and Dasara: Private cars are often halted at the foothills during peak festival days, with visitors required to take KSRTC shuttle buses."
+        ],
+        "funFacts": [
+            "Chamundi Hills is named after the goddess Chamundeshwari.",
+            "The hill is a prominent feature of Mysuru's skyline.",
+            "The summit can be reached by road or a traditional staircase."
+        ],
+        "bestTimeToVisit": "October to March"
+    },
+    {
+        "id": "st-philomenas-church",
+        "name": "St. Philomena's Church",
+        "shortDesc": "A towering Neo-Gothic Catholic cathedral in Mysuru famous for its 175-foot twin spires and underground crypt.",
+        "longDesc": "St. Philomena's Church is a prominent Catholic church in Mysuru, admired for its neo-Gothic architecture and tall twin spires. The present building was developed in the twentieth century and was inspired by European Gothic church design, with pointed arches, stained-glass windows and a spacious interior. It is an active place of worship as well as an architectural landmark, attracting visitors interested in the city's varied heritage. Visitors are welcome to appreciate the building respectfully, while being mindful of services and prayer activities taking place inside.",
+        "categories": [
+            "Architecture",
+            "Religious",
+            "Culture"
+        ],
+        "isPopular": false,
+        "location": {
+            "city": "Mysuru",
+            "state": "Karnataka",
+            "country": "India"
+        },
+        "images": {
+            "thumbnail": "../Assets/destinations/Mysuru/stphilonemaChurch.jpg",
+            "hero": "../Assets/destinations/Mysuru/stphilonemaChurch.jpg",
+            "gallery": []
+        },
+        "overview": "A grand Neo-Gothic cathedral in Mysuru inspired by Germany's Cologne Cathedral, celebrated for its 175-foot twin spires, vibrant stained glass, and subterranean relic crypt.",
+        "highlights": [
+            "Northern Mysuru Landmark: Located on Ashoka Road in Lashkar Mohalla, roughly 2 km north of Mysore Palace and 2.5 km from Mysuru Junction railway station.",
+            "Skyline-Defining Spires: Its twin 175-foot towers rise prominently above central Mysuru and can be spotted from miles away.",
+            "Easy City Circuit Pairing: Positioned along the main route connecting Mysore Palace, Devaraja Market, and Srirangapatna.",
+            "Spacious Walled Compound: Set within a quiet gated courtyard offering complimentary on-site parking for cars and two-wheelers."
+        ],
+        "keyfeatures": [
+            "Cologne-Inspired Neo-Gothic Design: Features a Latin cross floor plan, pointed arches, ribbed vaults, and 175-foot twin spires housing three church bells.",
+            "French Stained-Glass Windows: Tall lancet windows depicting scenes from the Nativity, Last Supper, Crucifixion, Resurrection, and Ascension of Christ.",
+            "Underground Relic Crypt: A quiet catacomb beneath the main marble altar preserving a 3rd-century relic and French statue of Saint Philomena.",
+            "800-Seat Vaulted Nave: A grand main prayer hall lined with Corinthian-style columns and local cultural touches, including female statues draped in traditional sarees."
+        ],
+        "entryFees": [
+            "Cathedral & Crypt Entry: Free for all visitors (Indian and foreign).",
+            "On-Site Parking: Free inside the church compound."
+        ],
+        "timings": [
+            "Visiting Hours: 5:00 AM to 6:00 PM daily (open until 8:00 PM on evenings with scheduled services).",
+            "Daily Mass Schedule: Morning Masses at 5:30 AM (Tamil), 6:15 AM (Kannada), and 7:00 AM (English); Evening Mass at 6:00 PM (Kannada).",
+            "Closed On: Open all 7 days of the week (busiest on Sundays and during the annual feast day on August 11)."
+        ],
+        "nearbyAttractions": [
+            {
+                "id": "mysore-palace",
+                "name": "Mysore Palace",
+                "description": "Mysuru's famous royal palace with ornate halls and grand architecture.",
+                "image": "../Assets/destinations/Mysuru/mysorePalace.jpeg"
+            },
+            {
+                "id": "chamundi-hills",
+                "name": "Chamundi Hills",
+                "description": "A hilltop landmark offering views over Mysuru.",
+                "image": "../Assets/destinations/Mysuru/chamumdiHills.jpg"
+            }
+        ],
+        "travelTips": [
+            "Respect the indoor photography ban: Photos are welcome in the outer courtyard, but strictly prohibited inside the main prayer hall and underground crypt.",
+            "Visit around 4:00 PM to 5:30 PM: Late afternoon sunlight illuminates the stained-glass windows from the outside without interrupting morning Mass.",
+            "Dress modestly and maintain silence: Cover shoulders and knees, remove hats, and avoid walking through the central nave while Holy Mass is underway.",
+            "Do not miss the underground crypt: Take the stairs beside the main altar down into the cool stone catacomb and exit via the short rear tunnel."
+        ],
+        "funFacts": [
+            "The church is known for its neo-Gothic design.",
+            "Its twin spires make it recognisable in Mysuru.",
+            "Stained-glass windows add colour to the church interior."
+        ],
+        "bestTimeToVisit": "October to March"
+    }
+]

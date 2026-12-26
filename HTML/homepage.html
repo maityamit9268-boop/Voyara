@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel with us</title>
+    <link rel="stylesheet" href="../CSS/main.css">
+    <link rel="stylesheet" href="../CSS/Responsive/media-queries.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Anek+Devanagari:wght@100..800&family=Cantora+One&family=Kaisei+Tokumin&family=Signika:wght@300..700&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<body>
+    <div class="hero" id="hero">
+
+        <img class="background" src="../Assets/scenery.jpg" alt="image">
+
+        <div class="overlay"></div>
+
+        <nav class="navbar">
+
+            <div class="name">Voyara</div>
+
+            <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-controls="site-nav" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <div class="redirect" id="site-nav">
+                <a href="" class="links">Home</a>
+                <a href="#faq" class="links">FAQs</a>
+                <a href="#footer" class="links">Support</a>
+            </div>
+
+        </nav>
+
+        <div class="hero-content">
+
+            <h1>The world is yours to discover</h1>
+
+            <p>Explore remarkable destinations, uncover fascinating places, and find inspirations for your next
+                adventure.</p>
+
+            <button class="about-btn" type="button" aria-haspopup="dialog"><span class="button-content"><span class="button-label">About</span></span></button>
+            <button class="explore-btn">
+                <span class="button-content"><span class="button-label">Explore</span><img src="../Assets/Icons/move-up-right.svg" alt=""></span>
+            </button>
+
+        </div>
+        
+        <div class="scroll-down">
+            <button class="scroll"><img src="../Assets/Icons/circle-chevron-down.svg" alt=""></button>
+    
+        </div>
+    </div>
+
+
+    <div class="popular-destinations">
+
+        <h2>Popular destinations</h2>
+
+        <div class="cards-container">
+
+            <button id="previous-image" class="previous-image"><img src="../Assets/Icons/circle-arrow-left.svg"
+                    alt=""></button>
+            <button id="next-image" class="next-image"> <img src="../Assets/Icons/circle-arrow-right.svg"
+                    alt=""></button>
+
+            <div id="previous-card" class="cards previous-card">
+                <img src="" alt="" class="card-image-previous">
+                <h3>Delhi</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Suscipit fuga qui a</p>
+            </div>
+
+            <div id="active-card" class="cards active-card">
+                <img src="" alt="" class="card-image-active">
+                <h3>Mumbai</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Suscipit fuga qui a</p>
+            </div>
+
+            <div id="next-card" class="cards next-card">
+                <img src="" alt="" class="card-image-next">
+                <h3>Delhi</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Suscipit fuga qui a </p>
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="FAQ" id="faq">
+
+        <h2>Frequently Answered Questions</h2>
+
+        <div class="faq-container">
+
+            <div class="questions">
+                <h4>What is Voyara?</h4>
+            </div>
+            <div class="answers">Voyara is a travel discovery platform that helps you explore interesting destinations
+                and learn more about places worth visiting.
+
+            </div>
+
+            <div class="questions">
+                <h4>Can I search for destinations by city?</h4>
+            </div>
+            <div class="answers">Yes! You can search for a city and discover popular attractions and destinations
+                located there.</div>
+
+            <div class="questions">
+                <h4> Can I find information about tourist attractions?</h4>
+            </div>
+            <div class="answers">Yes. Each destination page provides information about its history, highlights, entry
+                fees, timings and travel tips.</div>
+
+            <div class="questions">
+                <h4>Does Voyara offer hotel or ticket bookings?</h4>
+            </div>
+            <div class="answers">No. Voyara currently focuses on destination discovery and providing useful travel
+                information.</div>
+
+            <div class="questions">
+                <h4>Can I discover different types of destinations?</h4>
+            </div>
+            <div class="answers">Yes! You can explore historical landmarks, architectural attractions, natural locations
+                and adventure spots.</div>
+
+        </div>
+
+    </div>
+
+    <!-- Explore Popup -->
+    <div class="explore-overlay">
+
+        <div class="explore-popup">
+
+            <button class="popup-back" type="button" aria-label="Back">
+                <img src="../Assets/Icons/move-left (1).svg" alt="">
+                <span>Back</span>
+            </button>
+
+            <!-- Search Section -->
+            <div class="search-section">
+
+                <div class="search-bar">
+
+                    <div class="search-input">
+
+                        <img class="location-icon" src="../Assets/Icons/map-pin.svg" alt="location"> </img>
+
+                        <input type="text" placeholder="Search city or place...">
+
+                        <button class="clear"> <img src="../Assets/Icons/circle-x.svg" alt=""></button>
+
+                    </div>
+
+                    <button class="search-btn"> <img src="../Assets/Icons/search (2).svg" alt=""></button>
+
+                </div>
+
+            </div>
+
+            <!-- Popular Spots -->
+            <div class="popular-spots">
+
+                <h2>Popular spots</h2>
+
+                <div class="destination-list">
+
+                    <template id="destination-template">
+
+                         <div class="destination-item">
+
+                            <img class="destination-image" src="" alt="">
+
+                            <div class="destination-info">
+
+                                <h3 class="destination-name"></h3>
+                                <p class="destination-location">
+                                    <img class="destination-location-icon" src="../Assets/Icons/map-pin.svg" alt="">
+                                    <span></span>
+                                </p>
+
+                            </div>
+
+                            <img class="destination-arrow" src="../Assets/Icons/move-up-right.svg"></img>
+
+                        </div>
+
+                    </template>
+
+                    <p class="no-results" role="status" hidden>Please try something else.</p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="about-overlay">
+        <section class="about-popup" id="about-popup" role="dialog" aria-modal="true" aria-labelledby="about-title">
+            <button class="about-close" type="button" aria-label="Close About dialog">
+                <img src="../Assets/Icons/circle-x.svg" alt="">
+            </button>
+            <h2 id="about-title">About Voyara</h2>
+            <p>Voyara helps you discover remarkable destinations, explore the stories behind them, and find useful details for your next adventure.</p>
+        </section>
+    </div>
+
+    <footer class="footer" id="footer">
+
+        <div class="footer-name">Voyara</div>
+
+        <div class="footer-para">Create Memories.Have fun.Discover Places</div>
+
+        <hr class="underline">
+
+        <div class="tags">
+            <a class="footer-explore" href="#hero">explore</a>
+            <a class="footer-about" href="#about-popup">about</a>
+            <span>contact</span>
+        </div>
+
+        <hr class="underline">
+
+        <div class="footer-para">© 2026 Voyara. All rights reserved.</div>
+
+        <div class="help">
+            <h2>
+                Still need help?
+            </h2>
+            <p>contact us on - voyaraofficial@gmail.com</p>
+        </div>
+
+
+    </footer>
+
+    <script src="../JavaScript/homepage.js"></script>
+    <script src="../JavaScript/mobile-nav.js"></script>
+
+</body>
+
+</html>
